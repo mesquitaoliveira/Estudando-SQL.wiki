@@ -1,5 +1,3 @@
-# Estudando - SQL
-
 # Índice
 Dia 1
 - Introdução ao SQL: o que é SQL, para que serve e como funciona;
